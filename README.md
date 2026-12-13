@@ -11,18 +11,6 @@ I’m a Software Developer & AI Engineer focused on building **high-leverage sys
 -  Former iOS Engineer @ **Lumination AI**
 -  Former Frontend Engineer @ **Outlier AI**
 
-
-# Hello, I'm Sandeepan Nandi 👋
-
-## About Me
-I’m a Software Developer & AI Engineer focused on building **high-leverage systems** that scale.
-
-### Experience
--  App Developer @ **BRXLabs**
--  Software Engineer @ **Sequencer**
--  Former iOS Engineer @ **Lumination AI**
--  Former Frontend Engineer @ **Outlier AI**
-
 ---
 
 ##  Current Projects
