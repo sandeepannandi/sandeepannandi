@@ -11,12 +11,24 @@ I’m a Software Developer & AI Engineer focused on building **high-leverage sys
 -  Former iOS Engineer @ **Lumination AI**
 -  Former Frontend Engineer @ **Outlier AI**
 
+
+# Hello, I'm Sandeepan Nandi 👋
+
+## About Me
+I’m a Software Developer & AI Engineer focused on building **high-leverage systems** that scale.
+
+### Experience
+-  App Developer @ **BRXLabs**
+-  Software Engineer @ **Sequencer**
+-  Former iOS Engineer @ **Lumination AI**
+-  Former Frontend Engineer @ **Outlier AI**
+
 ---
 
 ##  Current Projects
 
 -  **[Clix](https://github.com/sandeepannandi/Clix)** - Generate/edit thumbnails (prompt, video, sketch, references)  
--  **[Ore](https://itsore.com)** - Brand asset generation, brand consulting & brand videos [Saas]
+-  **[Ore](https://itsore.com)** - Brand asset generation, brand consulting & brand videos
 -  **[ExpensePal](https://expensepal.sandi.runs-on.dev/)** - The only expense tracker you'll ever need in any situation [Saas]
 -  **[Nari](https://nari.sandi.runs-on.dev/)** - The #1 PCOS companion app for women [Saas]
 -  **[SlapYourWin](https://github.com/sandeepannandi/SpankYourWin)** - Spank your windows or insert USB to make it moan
