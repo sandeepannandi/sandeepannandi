@@ -19,7 +19,7 @@ I’m a Software Developer & AI Engineer focused on building **high-leverage sys
 -  **[Ore](https://itsore.com)** - Brand asset generation, brand consulting & brand videos
 -  **[ExpensePal](https://expensepal.sandi.runs-on.dev/)** - The only expense tracker you'll ever need in any situation [Saas]
 -  **[Nari](https://nari.sandi.runs-on.dev/)** - The #1 PCOS companion app for women [Saas]
--  **[Hob](https://hob-app.netlify.app/)** - Your own AI agent app with alien bots you create
+-  **[Hob](https://hob-app.netlify.app/)** - Your own AI agent app with alien bots you create [SaaS]
 -  **[SlapYourWin](https://github.com/sandeepannandi/SpankYourWin)** - Spank your windows or insert USB to make it moan
 -  **[SliceCam](https://github.com/sandeepannandi/SliceCam)** - Slash flying fruits with real-time hand tracking
 -  **[Qlearo](https://github.com/sandeepannandi/Qlearo)** - An AI search engine with a generative UI
