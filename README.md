@@ -103,4 +103,3 @@ I’m a Software Developer & AI Engineer focused on building **high-leverage sys
 [![Play%20Store](https://img.shields.io/badge/Play%20Store-34A853?style=flat&logo=google-play&logoColor=white)](https://play.google.com/store/apps/dev?id=5510395275497209701)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=flat&logo=medium&logoColor=white)](https://medium.com/@sandeepannandi)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/sandeepannandi)
-
